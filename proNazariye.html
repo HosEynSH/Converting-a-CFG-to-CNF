@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تبدیل CFG به CNF</title>
+    <link rel="stylesheet" href="proNazariye.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>تبدیل گرامر مستقل از متن (CFG) به فرم نرمال چامسکی (CNF)</h1>
+            <p>پروژه درس نظریه زبان‌ها و ماشین‌ها</p>
+        </header>
+        
+        <div class="content">
+            <div class="input-section">
+                <h2>ورودی گرامر</h2>
+                <div class="upload-area">
+                    <input type="file" id="fileInput" accept=".txt">
+                    <label for="fileInput" class="file-label">
+                        <span>فایل گرامر را انتخاب یا اینجا رها کنید</span>
+                    </label>
+                    <p class="file-name" id="fileName">هیچ فایلی انتخاب نشده</p>
+                </div>
+                
+                <h3>یا به صورت دستی وارد کنید:</h3>
+                <textarea id="manualInput" placeholder="مثال:
+3
+a b
+S A B
+S -> ASB
+A -> aAS | a | @
+B -> SbS | A | bb">
+</textarea>
+            </div>
+            
+            <div class="actions">
+                <button id="convertBtn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-6M12 8V2M4 12H2M10 12H8M16 12h-2M22 12h-2M18.36 18.36l-1.42-1.42M18.36 5.64l-1.42 1.42M5.64 18.36l1.42-1.42M5.64 5.64l1.42 1.42"></path><circle cx="12" cy="12" r="4"></circle></svg>
+                    <span>تبدیل به CNF</span>
+                </button>
+                <button id="exampleBtn">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72Z"></path><path d="m14 7 3 3"></path><path d="M5 6v4h4"></path><path d="M19 14v4h-4"></path></svg>
+                    <span>مثال نمونه</span>
+                </button>
+                <button id="downloadBtn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+                    <span>دانلود خروجی</span>
+                </button>
+            </div>
+            
+            <div class="output-section">
+                <h2>خروجی CNF</h2>
+                <div class="output-container">
+                    <pre id="output"></pre>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>استاد درس: استاد احمدرضا منتظرالقائم</p>
+            <p>دستیاران آموزشی: فائزه صالحی، مهرزاد انصاری پور، امیرحسین جعفری، کیارش گیلانیان، میعاد کیمیاگری، امیرطاها نجف، مهسا قندهای، سنا باقری</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <script src="proNazariye.js"></script>
+</body>
+</html>
